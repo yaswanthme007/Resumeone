@@ -1,0 +1,22 @@
+# Frontend (Next.js) ignores
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/.DS_Store
+frontend/*.pem
+frontend/*.tsbuildinfo
+frontend/next-env.d.ts
+frontend/.env*
+frontend/.vercel
+
+# Backend (Java/Maven) ignores
+backend/target/
+backend/.idea/
+backend/.vscode/
+backend/*.class
+backend/*.jar
+backend/*.war
+backend/*.ear
+backend/nbproject/
+backend/build/
