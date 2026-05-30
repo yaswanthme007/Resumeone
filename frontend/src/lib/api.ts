@@ -130,6 +130,20 @@ export const authApi = {
       return { data: { message: 'Password updated successfully (Mock)' } };
     }
     return axiosInstance.post('/auth/change-password', passwords);
+  },
+
+  forgotPassword: async (data: any) => {
+    if (USE_MOCK) {
+      return { data: { message: 'A password reset link was sent to your email (Mock).' } };
+    }
+    return axiosInstance.post('/auth/forgot-password', data);
+  },
+  
+  resetPassword: async (data: any) => {
+    if (USE_MOCK) {
+      return { data: { message: 'Your password has been successfully reset (Mock).' } };
+    }
+    return axiosInstance.post('/auth/reset-password', data);
   }
 };
 
